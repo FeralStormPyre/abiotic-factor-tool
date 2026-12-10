@@ -1,0 +1,16 @@
+{
+  "build": "9r69-503912",
+  "stack": [
+    "python",
+    "java",
+    "csharp",
+    "bash"
+  ],
+  "flags": {
+    "core": false,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 475,
+  "rev": "vmnq-d3f2"
+}
